@@ -15,4 +15,11 @@ console.log("Welcome to the Adventure Game");
 console.log("Prepare yourself for an epic journey!");
 
 // Get player name using readline-sync
-let playerName ="";
+let playerName = readline.question("What your name");
+
+// creat variable for player stats
+let gameRunning = true;
+let playerHealth = 100;
+let currentLocation = "village";
+let playerGold = 20;
+let inventory = [];
